@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Les mythes d’aujourd’hui</title>
+  <link rel="stylesheet" href="les mythes.css" />
+</head>
+
+<body>
+  <div class="bg-blur bg-blur--1" aria-hidden="true"></div>
+  <div class="bg-blur bg-blur--2" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <h1>les mythes d'aujourd'hui</h1>
+      </div>
+
+		<nav class="site-nav" aria-label="Navigation principale">
+			<a class="nav-link" href="index.html">les mythes</a>
+			<a class="nav-link" href="course.html">le sport</a>
+			<a class="nav-link" href="football.html">la musique</a>
+			<a class="nav-link" href="cinéma.html">le cinéma</a>
+			<a class="nav-link" href="inst.html">les réseaux sociaux</a>
+		</nav>
+
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="content">
+      <div class="hero">
+        <div class="hero-text">
+          <p class="kicker">Introduction</p>
+          <h2 class="hero-title">Les mythes modernes</h2>
+          <p class="hero-sub">
+            Des modèles admirés qui influencent nos rêves, nos comportements et nos valeurs.
+          </p>
+        </div>
+      </div>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>Définition</h2>
+          <div class="chip">Comprendre</div>
+        </div>
+
+        <div class="card-body">
+          <p> Dans le socité dite moderne le mythe occupe une place importante dans la vie de l'humain car il represente le priot de la vie sociale et culturelle </p>
+          <p>Les mythes d’aujourd’hui sont des personnes, des objets ou des idées que la société moderne idéalise et admire fortement. Ils influencent les comportements, les rêves et les valeurs des individus, notamment à travers les médias, le sport, la technologie et la célébrité.</p>
+          <p>Les mythes d’aujourd’hui sont des modèles modernes que la société admire et qui influencent notre manière de penser et de vivre.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>Les facteurs</h2>
+          <div class="chip">Analyse</div>
+        </div>
+
+        <div class="card-body">
+          <p>Les figures emblématiques d’aujourd’hui naissent grâce à plusieurs facteurs. D’abord, les médias et les réseaux sociaux jouent un rôle essentiel, car ils valorisent certaines personnalités et exagèrent leurs réussites, ce qui les rend idéales aux yeux du public. Ensuite, la société moderne est marquée par la recherche du succès, de la célébrité et de la reconnaissance. Les individus ont donc besoin de modèles auxquels s’identifier. Enfin, la répétition des images et des messages médiatiques renforce ces figures et les transforme progressivement en références majeures qui influencent les comportements et les rêves collectifs.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-name">yasmine rezgui</p>
+      <p class="footer-note">© <span id="year"></span> — Projet</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

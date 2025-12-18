@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Le sport — Course</title>
+  <link rel="stylesheet" href="les mythes.css" />
+</head>
+
+<body>
+  <div class="bg-blur bg-blur--1" aria-hidden="true"></div>
+  <div class="bg-blur bg-blur--2" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <h1>le sport</h1>
+      </div>
+
+	<nav class="site-nav" aria-label="Navigation principale">
+		<a class="nav-link" href="index.html">les mythes</a>
+		<a class="nav-link" href="course.html">le sport</a>
+		<a class="nav-link" href="football.html">la musique</a>
+		<a class="nav-link" href="cinéma.html">le cinéma</a>
+		<a class="nav-link" href="inst.html">les réseaux sociaux</a>
+	</nav>
+
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="content">
+      <div class="hero hero--sport">
+        <div class="hero-text">
+          <p class="kicker">Athlétisme</p>
+          <h2 class="hero-title">Toufik Makhloufi</h2>
+          <p class="hero-sub">
+            Spécialiste du demi-fond, célèbre notamment pour le 1500 mètres.
+          </p>
+        </div>
+      </div>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>Toufik Makhloufi</h2>
+          <div class="chip">Course</div>
+        </div>
+
+        <div class="card-body">
+          <p>Toufik Makhloufi est un athlète algérien, spécialiste des courses de demi-fond, notamment le 1500 mètres. Il s’est illustré en remportant la médaille d’or aux Jeux olympiques de Londres en 2012, ce qui fait de lui l’un des sportifs arabes les plus célèbres en athlétisme.</p>
+        </div>
+      </article>
+
+      <section class="gallery card">
+        <div class="card-head">
+          <h2>Galerie</h2>
+          <div class="chip">Photos</div>
+        </div>
+
+        <div class="gallery-grid">
+          <img class="taw" src="taw.jpg" alt="Toufik Makhloufi 1">
+          <img class="taw" src="taw1.jpg" alt="Toufik Makhloufi 2">
+          <img class="taw" src="taw2.jpg" alt="Toufik Makhloufi 3">
+          <img class="taw" src="taw3.jpg" alt="Toufik Makhloufi 4">
+          <img class="taw" src="taw4.jpg" alt="Toufik Makhloufi 5">
+          <img class="taw" src="taw5.jpg" alt="Toufik Makhloufi 6">
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-name">yasmine rezgui</p>
+      <p class="footer-note">© <span id="year"></span> — Projet</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

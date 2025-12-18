@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Le sport — Football</title>
+  <link rel="stylesheet" href="les mythes.css" />
+</head>
+
+<body>
+  <div class="bg-blur bg-blur--1" aria-hidden="true"></div>
+  <div class="bg-blur bg-blur--2" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <h1>le sport</h1>
+      </div>
+
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a class="nav-link" href="index.html">les mythes</a>
+        <a class="nav-link is-active" href="sport.html">le sport</a>
+        <a class="nav-link" href="musique.html">la musique</a>
+        <a class="nav-link" href="cinéma.html">le cinéma</a>
+        <a class="nav-link" href="réseaux.html">les réseaux sociaux</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="content">
+
+      <!-- HERO -->
+      <div class="hero hero--football">
+        <div class="hero-text">
+          <p class="kicker">Football</p>
+          <h2 class="hero-title">Joueurs emblématiques</h2>
+          <p class="hero-sub">
+            Technique, créativité et impact médiatique : des figures sportives très suivies.
+          </p>
+        </div>
+      </div>
+
+      <!-- CARD 1 -->
+      <article class="card">
+        <div class="card-head">
+          <h2>Youssef Msakni</h2>
+          <div class="chip">Tunisie</div>
+        </div>
+
+        <div class="card-body">
+          <p>Youssef Msakni est un footballeur international tunisien. Il évolue principalement au poste d’ailier offensif et est considéré comme l’un des meilleurs joueurs tunisiens de l’ère moderne, grâce à sa technique, sa vision du jeu et sa capacité à marquer et à faire marquer.</p>
+        </div>
+
+        <div class="media-block">
+          <div class="video-wrap">
+            <video controls>
+              <source src="msekni.mp4" type="video/mp4">
+            </video>
+          </div>
+
+          <div class="gallery-grid gallery-grid--3">
+            <img class="taw" src="you.jpg" alt="Youssef Msakni 1">
+            <img class="taw" src="you1.jpg" alt="Youssef Msakni 2">
+            <img class="taw" src="you2.jpg" alt="Youssef Msakni 3">
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 2 -->
+      <article class="card">
+        <div class="card-head">
+          <h2>Youcef Belaïli</h2>
+          <div class="chip">Algérie</div>
+        </div>
+
+        <div class="card-body">
+          <p>Youcef Belaïli est un footballeur international algérien qui évolue au poste d’ailier offensif. Il est reconnu pour sa technique élevée, ses dribbles, sa créativité et sa capacité à marquer et à créer des occasions, et il fait partie des joueurs les plus importants de l’équipe nationale algérienne ces dernières années.</p>
+        </div>
+
+        <div class="media-block">
+          <div class="video-wrap">
+            <video controls>
+              <source src="bleili.mp4" type="video/mp4">
+            </video>
+          </div>
+
+          <div class="gallery-grid gallery-grid--3">
+            <img class="taw" src="yous.jpg" alt="Youcef Belaïli 1">
+            <img class="taw" src="yous1.jpg" alt="Youcef Belaïli 2">
+            <img class="taw" src="yous2.jpg" alt="Youcef Belaïli 3">
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-name">yasmine rezgui</p>
+      <p class="footer-note">© <span id="year"></span> — Projet</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

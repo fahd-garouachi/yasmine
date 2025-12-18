@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Le cinéma</title>
+  <link rel="stylesheet" href="les mythes.css" />
+</head>
+
+<body>
+  <div class="bg-blur bg-blur--1" aria-hidden="true"></div>
+  <div class="bg-blur bg-blur--2" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <h1>le cinéma</h1>
+      </div>
+
+	<nav class="site-nav" aria-label="Navigation principale">
+		<a class="nav-link" href="index.html">les mythes</a>
+		<a class="nav-link" href="course.html">le sport</a>
+		<a class="nav-link" href="football.html">la musique</a>
+		<a class="nav-link" href="cinéma.html">le cinéma</a>
+		<a class="nav-link" href="inst.html">les réseaux sociaux</a>
+	</nav>
+
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="content">
+      <div class="hero">
+        <div class="hero-text">
+          <p class="kicker">Personnalité</p>
+          <h2 class="hero-title">Karim Gharbi</h2>
+          <p class="hero-sub">
+            Un acteur tunisien connu pour ses rôles dans plusieurs séries et films tunisiens.
+          </p>
+        </div>
+      </div>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>Karim Gharbi</h2>
+          <div class="chip">Cinéma & Théâtre</div>
+        </div>
+
+        <div class="card-body">
+          <p>Karim Gharbi est un acteur tunisien connu pour ses rôles dans plusieurs séries et films tunisiens. Il s’est fait remarquer par son talent et sa capacité à incarner différents personnages avec réalisme. Parmi ses atouts principaux, on compte ses rôles comiques, ses pièces de théâtre et son style particulier pour faire rire les spectateurs, ce qui lui a valu une grande popularité auprès du public tunisien.</p>
+        </div>
+      </article>
+
+      <section class="gallery card">
+        <div class="card-head">
+          <h2>Galerie</h2>
+          <div class="chip">Photos</div>
+        </div>
+
+        <div class="gallery-grid">
+          <img class="taw" src="kar.jpg" alt="Karim Gharbi 1">
+          <img class="taw" src="kar1.jpg" alt="Karim Gharbi 2">
+          <img class="taw" src="kar2.jpg" alt="Karim Gharbi 3">
+          <img class="taw" src="kar3.jpg" alt="Karim Gharbi 4">
+          <img class="taw" src="kar4.jpg" alt="Karim Gharbi 5">
+          <img class="taw" src="kar5.jpg" alt="Karim Gharbi 6">
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-name">yasmine rezgui</p>
+      <p class="footer-note">© <span id="year"></span> — Projet</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
